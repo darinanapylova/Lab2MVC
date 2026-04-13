@@ -1,0 +1,258 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\darin\\OneDrive\\Desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\Dotnet\\MvcMovie\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AA96429F-8DFE-47BB-9858-F57ECD50D540}|MvcMovie\\MvcMovie.csproj|c:\\users\\darin\\onedrive\\desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\dotnet\\mvcmovie\\mvcmovie\\views\\movies\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AA96429F-8DFE-47BB-9858-F57ECD50D540}|MvcMovie\\MvcMovie.csproj|solutionrelative:mvcmovie\\views\\movies\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA96429F-8DFE-47BB-9858-F57ECD50D540}|MvcMovie\\MvcMovie.csproj|c:\\users\\darin\\onedrive\\desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\dotnet\\mvcmovie\\mvcmovie\\views\\movies\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AA96429F-8DFE-47BB-9858-F57ECD50D540}|MvcMovie\\MvcMovie.csproj|solutionrelative:mvcmovie\\views\\movies\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA96429F-8DFE-47BB-9858-F57ECD50D540}|MvcMovie\\MvcMovie.csproj|c:\\users\\darin\\onedrive\\desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\dotnet\\mvcmovie\\mvcmovie\\views\\movies\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AA96429F-8DFE-47BB-9858-F57ECD50D540}|MvcMovie\\MvcMovie.csproj|solutionrelative:mvcmovie\\views\\movies\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\darin\\OneDrive\\Desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\Dotnet\\MvcMovie\\MvcMovie\\Migrations\\20260413111027_New_DataAnnotations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MvcMovie\\Migrations\\20260413111027_New_DataAnnotations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\darin\\OneDrive\\Desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\Dotnet\\MvcMovie\\MvcMovie\\Migrations\\20260413110909_AddRating.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MvcMovie\\Migrations\\20260413110909_AddRating.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA96429F-8DFE-47BB-9858-F57ECD50D540}|MvcMovie\\MvcMovie.csproj|c:\\users\\darin\\onedrive\\desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\dotnet\\mvcmovie\\mvcmovie\\mvcmovie.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AA96429F-8DFE-47BB-9858-F57ECD50D540}|MvcMovie\\MvcMovie.csproj|solutionrelative:mvcmovie\\mvcmovie.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA96429F-8DFE-47BB-9858-F57ECD50D540}|MvcMovie\\MvcMovie.csproj|c:\\users\\darin\\onedrive\\desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\dotnet\\mvcmovie\\mvcmovie\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA96429F-8DFE-47BB-9858-F57ECD50D540}|MvcMovie\\MvcMovie.csproj|solutionrelative:mvcmovie\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA96429F-8DFE-47BB-9858-F57ECD50D540}|MvcMovie\\MvcMovie.csproj|c:\\users\\darin\\onedrive\\desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\dotnet\\mvcmovie\\mvcmovie\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA96429F-8DFE-47BB-9858-F57ECD50D540}|MvcMovie\\MvcMovie.csproj|solutionrelative:mvcmovie\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\darin\\OneDrive\\Desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\Dotnet\\MvcMovie\\MvcMovie\\Migrations\\20260413104742_Rating.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MvcMovie\\Migrations\\20260413104742_Rating.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA96429F-8DFE-47BB-9858-F57ECD50D540}|MvcMovie\\MvcMovie.csproj|c:\\users\\darin\\onedrive\\desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\dotnet\\mvcmovie\\mvcmovie\\models\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA96429F-8DFE-47BB-9858-F57ECD50D540}|MvcMovie\\MvcMovie.csproj|solutionrelative:mvcmovie\\models\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA96429F-8DFE-47BB-9858-F57ECD50D540}|MvcMovie\\MvcMovie.csproj|c:\\users\\darin\\onedrive\\desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\dotnet\\mvcmovie\\mvcmovie\\views\\movies\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AA96429F-8DFE-47BB-9858-F57ECD50D540}|MvcMovie\\MvcMovie.csproj|solutionrelative:mvcmovie\\views\\movies\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA96429F-8DFE-47BB-9858-F57ECD50D540}|MvcMovie\\MvcMovie.csproj|c:\\users\\darin\\onedrive\\desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\dotnet\\mvcmovie\\mvcmovie\\views\\movies\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AA96429F-8DFE-47BB-9858-F57ECD50D540}|MvcMovie\\MvcMovie.csproj|solutionrelative:mvcmovie\\views\\movies\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA96429F-8DFE-47BB-9858-F57ECD50D540}|MvcMovie\\MvcMovie.csproj|c:\\users\\darin\\onedrive\\desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\dotnet\\mvcmovie\\mvcmovie\\controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA96429F-8DFE-47BB-9858-F57ECD50D540}|MvcMovie\\MvcMovie.csproj|solutionrelative:mvcmovie\\controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA96429F-8DFE-47BB-9858-F57ECD50D540}|MvcMovie\\MvcMovie.csproj|c:\\users\\darin\\onedrive\\desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\dotnet\\mvcmovie\\mvcmovie\\models\\moviegenreviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA96429F-8DFE-47BB-9858-F57ECD50D540}|MvcMovie\\MvcMovie.csproj|solutionrelative:mvcmovie\\models\\moviegenreviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20260413111027_New_DataAnnotations.cs",
+              "DocumentMoniker": "C:\\Users\\darin\\OneDrive\\Desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\Dotnet\\MvcMovie\\MvcMovie\\Migrations\\20260413111027_New_DataAnnotations.cs",
+              "RelativeDocumentMoniker": "MvcMovie\\Migrations\\20260413111027_New_DataAnnotations.cs",
+              "ToolTip": "C:\\Users\\darin\\OneDrive\\Desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\Dotnet\\MvcMovie\\MvcMovie\\Migrations\\20260413111027_New_DataAnnotations.cs",
+              "RelativeToolTip": "MvcMovie\\Migrations\\20260413111027_New_DataAnnotations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T11:10:27.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20260413110909_AddRating.cs",
+              "DocumentMoniker": "C:\\Users\\darin\\OneDrive\\Desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\Dotnet\\MvcMovie\\MvcMovie\\Migrations\\20260413110909_AddRating.cs",
+              "RelativeDocumentMoniker": "MvcMovie\\Migrations\\20260413110909_AddRating.cs",
+              "ToolTip": "C:\\Users\\darin\\OneDrive\\Desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\Dotnet\\MvcMovie\\MvcMovie\\Migrations\\20260413110909_AddRating.cs",
+              "RelativeToolTip": "MvcMovie\\Migrations\\20260413110909_AddRating.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T11:09:09.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MvcMovie",
+              "DocumentMoniker": "C:\\Users\\darin\\OneDrive\\Desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\Dotnet\\MvcMovie\\MvcMovie\\MvcMovie.csproj",
+              "RelativeDocumentMoniker": "MvcMovie\\MvcMovie.csproj",
+              "ToolTip": "C:\\Users\\darin\\OneDrive\\Desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\Dotnet\\MvcMovie\\MvcMovie\\MvcMovie.csproj",
+              "RelativeToolTip": "MvcMovie\\MvcMovie.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-13T10:52:56.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20260413104742_Rating.cs",
+              "DocumentMoniker": "C:\\Users\\darin\\OneDrive\\Desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\Dotnet\\MvcMovie\\MvcMovie\\Migrations\\20260413104742_Rating.cs",
+              "RelativeDocumentMoniker": "MvcMovie\\Migrations\\20260413104742_Rating.cs",
+              "ToolTip": "C:\\Users\\darin\\OneDrive\\Desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\Dotnet\\MvcMovie\\MvcMovie\\Migrations\\20260413104742_Rating.cs",
+              "RelativeToolTip": "MvcMovie\\Migrations\\20260413104742_Rating.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T10:47:42.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "C:\\Users\\darin\\OneDrive\\Desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\Dotnet\\MvcMovie\\MvcMovie\\Models\\SeedData.cs",
+              "RelativeDocumentMoniker": "MvcMovie\\Models\\SeedData.cs",
+              "ToolTip": "C:\\Users\\darin\\OneDrive\\Desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\Dotnet\\MvcMovie\\MvcMovie\\Models\\SeedData.cs",
+              "RelativeToolTip": "MvcMovie\\Models\\SeedData.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAQwDMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T10:45:43.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\darin\\OneDrive\\Desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\Dotnet\\MvcMovie\\MvcMovie\\Views\\Movies\\Details.cshtml",
+              "RelativeDocumentMoniker": "MvcMovie\\Views\\Movies\\Details.cshtml",
+              "ToolTip": "C:\\Users\\darin\\OneDrive\\Desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\Dotnet\\MvcMovie\\MvcMovie\\Views\\Movies\\Details.cshtml",
+              "RelativeToolTip": "MvcMovie\\Views\\Movies\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-13T10:44:04.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\darin\\OneDrive\\Desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\Dotnet\\MvcMovie\\MvcMovie\\Views\\Movies\\Delete.cshtml",
+              "RelativeDocumentMoniker": "MvcMovie\\Views\\Movies\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\darin\\OneDrive\\Desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\Dotnet\\MvcMovie\\MvcMovie\\Views\\Movies\\Delete.cshtml",
+              "RelativeToolTip": "MvcMovie\\Views\\Movies\\Delete.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACkAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-13T10:43:32.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\darin\\OneDrive\\Desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\Dotnet\\MvcMovie\\MvcMovie\\Views\\Movies\\Create.cshtml",
+              "RelativeDocumentMoniker": "MvcMovie\\Views\\Movies\\Create.cshtml",
+              "ToolTip": "C:\\Users\\darin\\OneDrive\\Desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\Dotnet\\MvcMovie\\MvcMovie\\Views\\Movies\\Create.cshtml",
+              "RelativeToolTip": "MvcMovie\\Views\\Movies\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-13T10:42:19.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "C:\\Users\\darin\\OneDrive\\Desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\Dotnet\\MvcMovie\\MvcMovie\\Models\\Movie.cs",
+              "RelativeDocumentMoniker": "MvcMovie\\Models\\Movie.cs",
+              "ToolTip": "C:\\Users\\darin\\OneDrive\\Desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\Dotnet\\MvcMovie\\MvcMovie\\Models\\Movie.cs",
+              "RelativeToolTip": "MvcMovie\\Models\\Movie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T10:38:38.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MovieGenreViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\darin\\OneDrive\\Desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\Dotnet\\MvcMovie\\MvcMovie\\Models\\MovieGenreViewModel.cs",
+              "RelativeDocumentMoniker": "MvcMovie\\Models\\MovieGenreViewModel.cs",
+              "ToolTip": "C:\\Users\\darin\\OneDrive\\Desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\Dotnet\\MvcMovie\\MvcMovie\\Models\\MovieGenreViewModel.cs",
+              "RelativeToolTip": "MvcMovie\\Models\\MovieGenreViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T10:36:00.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\darin\\OneDrive\\Desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\Dotnet\\MvcMovie\\MvcMovie\\Views\\Movies\\Index.cshtml",
+              "RelativeDocumentMoniker": "MvcMovie\\Views\\Movies\\Index.cshtml",
+              "ToolTip": "C:\\Users\\darin\\OneDrive\\Desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\Dotnet\\MvcMovie\\MvcMovie\\Views\\Movies\\Index.cshtml",
+              "RelativeToolTip": "MvcMovie\\Views\\Movies\\Index.cshtml",
+              "ViewState": "AgIAACwAAAAAAAAAAAAQwEcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-13T10:27:52.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\darin\\OneDrive\\Desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\Dotnet\\MvcMovie\\MvcMovie\\Program.cs",
+              "RelativeDocumentMoniker": "MvcMovie\\Program.cs",
+              "ToolTip": "C:\\Users\\darin\\OneDrive\\Desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\Dotnet\\MvcMovie\\MvcMovie\\Program.cs",
+              "RelativeToolTip": "MvcMovie\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAgwBUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T10:24:10.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MoviesController.cs",
+              "DocumentMoniker": "C:\\Users\\darin\\OneDrive\\Desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\Dotnet\\MvcMovie\\MvcMovie\\Controllers\\MoviesController.cs",
+              "RelativeDocumentMoniker": "MvcMovie\\Controllers\\MoviesController.cs",
+              "ToolTip": "C:\\Users\\darin\\OneDrive\\Desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\Dotnet\\MvcMovie\\MvcMovie\\Controllers\\MoviesController.cs",
+              "RelativeToolTip": "MvcMovie\\Controllers\\MoviesController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA5wDUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T09:55:04.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\darin\\OneDrive\\Desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\Dotnet\\MvcMovie\\MvcMovie\\Views\\Movies\\Edit.cshtml",
+              "RelativeDocumentMoniker": "MvcMovie\\Views\\Movies\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\darin\\OneDrive\\Desktop\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\mvc\\Dotnet\\MvcMovie\\MvcMovie\\Views\\Movies\\Edit.cshtml",
+              "RelativeToolTip": "MvcMovie\\Views\\Movies\\Edit.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-13T09:44:39.013Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
