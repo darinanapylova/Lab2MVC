@@ -1,0 +1,44 @@
+﻿@model MojePrzepisy.Models.Recipe
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-md-6 shadow-sm p-4 bg-white rounded">
+            <h2 class="mb-4 text-center">Edytuj przepis</h2>
+            <form asp-action="Edit">
+                <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+                <input type="hidden" asp-for="Id" />
+                <input type="hidden" asp-for="IsUserAdded" />
+
+                <div class="mb-3">
+                    <label asp-for="Name" class="form-label">Nazwa przepisu</label>
+                    <input asp-for="Name" class="form-control" />
+                    <span asp-validation-for="Name" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="Category" class="form-label">Kategoria</label>
+                    <select asp-for="Category" class="form-select">
+                        <option value="Śniadanie">Śniadanie</option>
+                        <option value="Obiad">Obiad</option>
+                        <option value="Kolacja">Kolacja</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="Ingredients" class="form-label">Składniki</label>
+                    <textarea asp-for="Ingredients" class="form-control" rows="3"></textarea>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="Instructions" class="form-label">Instrukcja</label>
+                    <textarea asp-for="Instructions" class="form-control" rows="4"></textarea>
+                </div>
+
+                <div class="d-flex gap-2">
+                    <button type="submit" class="btn btn-primary w-100">Zapisz zmiany</button>
+                    <a asp-action="Index" class="btn btn-outline-secondary w-100">Powrót</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

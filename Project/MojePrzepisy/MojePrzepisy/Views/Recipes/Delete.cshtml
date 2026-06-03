@@ -1,0 +1,44 @@
+﻿@model MojePrzepisy.Models.Recipe
+
+@{
+    ViewData["Title"] = "Usuń przepis";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow-sm border-danger">
+                <div class="card-header bg-danger text-white text-center">
+                    <h3 class="mb-0">Potwierdź usuwanie</h3>
+                </div>
+                <div class="card-body p-4">
+                    <p class="lead text-center">Czy na pewno chcesz usunąć ten przepis?</p>
+                    <hr />
+
+                    <dl class="row mt-4">
+                        <dt class="col-sm-4 text-muted">Nazwa:</dt>
+                        <dd class="col-sm-8 fw-bold">@Model.Name</dd>
+
+                        <dt class="col-sm-4 text-muted">Kategoria:</dt>
+                        <dd class="col-sm-8">@Model.Category</dd>
+
+                        <dt class="col-sm-4 text-muted">Składniki:</dt>
+                        <dd class="col-sm-8 text-truncate">@Model.Ingredients</dd>
+                    </dl>
+
+                    <div class="alert alert-warning small mt-3">
+                        Uwaga: Tej operacji nie można cofnąć.
+                    </div>
+
+                    <form asp-action="Delete" class="mt-4">
+                        <input type="hidden" asp-for="Id" />
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-danger btn-lg">Tak, usuń przepis</button>
+                            <a asp-action="Index" class="btn btn-outline-secondary">Nie, wróć do listy</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,72 @@
+﻿@model MojePrzepisy.Models.Recipe
+
+@{
+    ViewData["Title"] = "Szczegóły przepisu";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-10">
+
+            <div class="mb-4">
+                <a asp-action="Index" class="text-decoration-none text-muted fw-bold">
+                    &larr; Powrót do listy przepisów
+                </a>
+            </div>
+
+            <div class="card shadow-sm border-0 rounded-4 overflow-hidden">
+
+                <div class="card-header bg-white border-0 pt-5 px-5">
+                    <div class="d-flex justify-content-between align-items-start">
+                        <div>
+                            <span class="badge bg-primary px-3 py-2 mb-3">@Model.Category</span>
+                            <h1 class="display-4 fw-bold text-dark">@Model.Name</h1>
+                        </div>
+                        <form asp-action="ToggleFavorite" asp-route-id="@Model.Id" method="post">
+                            <input type="hidden" name="returnUrl" value="@Context.Request.Path" />
+                            <button type="submit" class="btn @(Model.IsFavorite ? "btn-danger" : "btn-outline-danger") rounded-pill px-4 fw-bold">
+                                @(Model.IsFavorite ? "Ulubiony" : "Dodaj do ulubionych")
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="card-body px-5 pb-5">
+                    <hr class="mb-5">
+
+                    <div class="row g-5">
+
+                        <div class="col-md-4 text-start">
+                            <h4 class="fw-bold mb-4 text-uppercase" style="letter-spacing: 1px;">Składniki</h4>
+                            <div class="text-secondary fs-5" style="white-space: pre-line; line-height: 1.8;">
+                                @Model.Ingredients
+                            </div>
+                        </div>
+
+                    
+                        <div class="col-md-8 text-start">
+                            <h4 class="fw-bold mb-4 text-uppercase" style="letter-spacing: 1px;">Sposób przygotowania</h4>
+                            <div class="text-dark fs-5" style="white-space: pre-line; line-height: 1.6;">
+                                @Model.Instructions
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <div class="mt-5 pt-4 border-top d-flex justify-content-between align-items-center">
+                        <div class="btn-group">
+                            @if (Model.IsUserAdded)
+                            {
+                                <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-outline-secondary px-4 me-2">Edytuj</a>
+                                <a asp-action="Delete" asp-route-id="@Model.Id" class="btn btn-outline-danger px-4">Usuń</a>
+                            }
+                        </div>
+                        <span class="text-muted small italic">
+                            @(Model.IsUserAdded ? "Przepis użytkownika" : "Przepis systemowy")
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
