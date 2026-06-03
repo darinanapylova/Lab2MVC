@@ -1,0 +1,15 @@
+version: '3.4'
+
+services:
+  mojeprzepisy:
+    platform: linux/amd64 
+    build:
+      context: .
+      dockerfile: MojePrzepisy/Dockerfile
+    ports:
+      - "5005:8080"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - DOTNET_SYSTEM_GLOBALIZATION_INVARIANT=1
+      - DOTNET_TieredCompilation=0 
+      - ASPNETCORE_URLS=http://+:8080 
