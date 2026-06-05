@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MojePrzepisy")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c17968228a2ec737db7b1714ab805f465a72399b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5a4ca46e6856286122e4d02bfa9bceb38e9c7976")]
 [assembly: System.Reflection.AssemblyProductAttribute("MojePrzepisy")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MojePrzepisy")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

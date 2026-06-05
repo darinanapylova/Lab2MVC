@@ -16,7 +16,8 @@ public class Recipe
     [Required(ErrorMessage = "Opisz sposób przygotowania")]
     public string Instructions { get; set; } = "";
     [Required(ErrorMessage = "Wybierz kategorię")]
-    public string Category { get; set; } = "";  
+    public int CategoryId { get; set; } 
+    public Category? Category { get; set; }
     public bool IsUserAdded { get; set; } = false;
     public bool IsFavorite { get; set; } = false;
 

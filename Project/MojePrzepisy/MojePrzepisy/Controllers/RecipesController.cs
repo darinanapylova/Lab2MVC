@@ -1,4 +1,5 @@
 ﻿using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc.Rendering; // Потрібно для випадаючих списків
 using Microsoft.EntityFrameworkCore;
 using MojePrzepisy.Data;
 using MojePrzepisy.Models;
@@ -14,29 +15,34 @@ namespace MojePrzepisy.Controllers
             _context = context;
         }
 
-        public async Task<IActionResult> Index(string searchString, string category)
+    
+        public async Task<IActionResult> Index(string searchString, int? categoryId)
         {
-            var recipes = from r in _context.Recipes select r;
+            var categories = await _context.Categories.ToListAsync();
+            ViewBag.Categories = new SelectList(categories, "Id", "Name");
+
+            var recipes = _context.Recipes.Include(r => r.Category).AsQueryable();
 
             if (!string.IsNullOrEmpty(searchString))
             {
                 recipes = recipes.Where(s => s.Name.ToLower().Contains(searchString.ToLower()));
             }
 
-            if (!string.IsNullOrEmpty(category) && category != "Wszystkie")
+            if (categoryId.HasValue && categoryId != 0)
             {
-                recipes = recipes.Where(x => x.Category == category);
+                recipes = recipes.Where(x => x.CategoryId == categoryId);
             }
 
-            ViewBag.CurrentCategory = category;
             return View(await recipes.ToListAsync());
         }
+
 
         public async Task<IActionResult> Details(int? id)
         {
             if (id == null) return NotFound();
 
             var recipe = await _context.Recipes
+                .Include(r => r.Category)
                 .FirstOrDefaultAsync(m => m.Id == id);
 
             if (recipe == null) return NotFound();
@@ -46,11 +52,18 @@ namespace MojePrzepisy.Controllers
 
         public async Task<IActionResult> Favorites()
         {
-            var favorites = await _context.Recipes.Where(r => r.IsFavorite).ToListAsync();
+            var favorites = await _context.Recipes
+                .Include(r => r.Category)
+                .Where(r => r.IsFavorite)
+                .ToListAsync();
             return View(favorites);
         }
 
-        public IActionResult Create() => View();
+        public async Task<IActionResult> Create()
+        {
+            ViewBag.CategoryId = new SelectList(await _context.Categories.ToListAsync(), "Id", "Name");
+            return View();
+        }
 
         [HttpPost]
         [ValidateAntiForgeryToken]
@@ -63,6 +76,8 @@ namespace MojePrzepisy.Controllers
                 await _context.SaveChangesAsync();
                 return RedirectToAction(nameof(Index));
             }
+
+            ViewBag.CategoryId = new SelectList(await _context.Categories.ToListAsync(), "Id", "Name");
             return View(recipe);
         }
 
@@ -73,6 +88,7 @@ namespace MojePrzepisy.Controllers
             var recipe = await _context.Recipes.FindAsync(id);
             if (recipe == null || !recipe.IsUserAdded) return NotFound();
 
+            ViewBag.CategoryId = new SelectList(await _context.Categories.ToListAsync(), "Id", "Name", recipe.CategoryId);
             return View(recipe);
         }
 
@@ -96,6 +112,7 @@ namespace MojePrzepisy.Controllers
                 }
                 return RedirectToAction(nameof(Index));
             }
+            ViewBag.CategoryId = new SelectList(await _context.Categories.ToListAsync(), "Id", "Name", recipe.CategoryId);
             return View(recipe);
         }
 
@@ -104,6 +121,7 @@ namespace MojePrzepisy.Controllers
             if (id == null) return NotFound();
 
             var recipe = await _context.Recipes
+                .Include(r => r.Category)
                 .FirstOrDefaultAsync(m => m.Id == id);
 
             if (recipe == null || !recipe.IsUserAdded) return NotFound();
@@ -124,6 +142,7 @@ namespace MojePrzepisy.Controllers
             return RedirectToAction(nameof(Index));
         }
 
+    
         [HttpPost]
         public async Task<IActionResult> ToggleFavorite(int id, string returnUrl)
         {
