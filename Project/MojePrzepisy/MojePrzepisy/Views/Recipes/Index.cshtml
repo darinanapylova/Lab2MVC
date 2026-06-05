@@ -1,4 +1,7 @@
-﻿@model IEnumerable<MojePrzepisy.Models.Recipe>
+﻿@using System.Linq
+@model IEnumerable<MojePrzepisy.Models.Recipe>
+
+
 
 <div class="d-flex justify-content-between align-items-center mb-4">
     <h2 class="fw-bold">Wszystkie Przepisy</h2>
@@ -13,11 +16,8 @@
     </div>
     <div class="col-md-4">
         <label class="form-label small fw-bold">Kategoria</label>
-        <select name="category" class="form-select">
-            <option value="Wszystkie">Wszystkie kategorie</option>
-            <option value="Śniadanie">Śniadanie</option>
-            <option value="Obiad">Obiad</option>
-            <option value="Kolacja">Kolacja</option>
+        <select name="categoryId" class="form-select" asp-items="ViewBag.Categories">
+            <option value="0">Wszystkie kategorie</option>
         </select>
     </div>
     <div class="col-md-3 d-flex align-items-end">
@@ -32,7 +32,9 @@
         <div class="col-md-4 mb-4">
             <div class="card h-100 shadow-sm border-0">
                 <div class="card-body">
-                    <span class="badge bg-info text-dark mb-2">@item.Category</span>
+            
+                    <span class="badge bg-info text-dark mb-2">@item.Category?.Name</span>
+                    
                     <h5 class="card-title fw-bold">
                         <a asp-action="Details" asp-route-id="@item.Id" class="text-decoration-none text-dark">@item.Name</a>
                     </h5>
